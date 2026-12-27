@@ -79,3 +79,28 @@ transition: 0.3s;}
 footer a:hover 
 {color: #38bdf8;
 text-decoration: underline;}
+/* Back to Top Button */
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 999;
+    border: none;
+    outline: none;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 25px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+#backToTop:hover {
+    background-color: #0056b3;
+    transform: translateY(-4px);
+}

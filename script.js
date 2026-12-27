@@ -5,7 +5,6 @@ const tabs=document.querySelectorAll('.tabs button');
 tabs.forEach(b=>b.onclick=()=>{tabs.forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('#events .card').forEach(c=>c.hidden=b.dataset.f!=='all'&&c.dataset.k!==b.dataset.f)});
 document.getElementById('f').onsubmit=e=>{e.preventDefault();document.getElementById('ok').hidden=false;e.target.reset()};
 const backToTop = document.getElementById("backToTop");
-// Show button when scrolling down
 window.onscroll = function () {
     if (document.body.scrollTop > 300 ||
         document.documentElement.scrollTop > 300) {
@@ -14,8 +13,6 @@ window.onscroll = function () {
         backToTop.style.display = "none";
     }
 };
-
-// Scroll smoothly to top
 backToTop.addEventListener("click", function () {
     window.scrollTo({
         top: 0,
